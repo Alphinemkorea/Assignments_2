@@ -1,0 +1,13 @@
+function sumNaturalNumbers(n) {
+    let sum = 0;
+
+    for (let i = 1; i <= n; i++) {
+        sum += i;
+    }
+
+    console.log(`The sum of natural numbers from 1 to ${n} is ${sum}.`);
+}
+
+// Example usage
+sumNaturalNumbers(5);
+sumNaturalNumbers(10); 
